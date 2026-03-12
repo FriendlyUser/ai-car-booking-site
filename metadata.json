@@ -1,0 +1,5 @@
+{
+  "name": "CarShare Search",
+  "description": "A modern car search UI with interactive map, real-time availability, and filtering options.",
+  "requestFramePermissions": ["geolocation"]
+}

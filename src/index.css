@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.custom-div-icon {
+  background: transparent;
+  border: none;
+}
